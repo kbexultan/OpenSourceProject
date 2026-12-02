@@ -12,13 +12,13 @@ Team members are responsible for building, testing, documenting, and improving t
 
 ## Team Members
 
-| # | Name |
-|---|------|
-| 1 | Bexultan Kalabay |
-| 2 | Azizbek Manarbekuly |
-| 3 | Zhiger Dinmukhamed |
-| 4 | Ashirali-Dulat Kopbergen |
-| 5 | Yerassyl Maitan |
+| # |           Name            |             Role                 |                        Responsibilities                                    |
+|---|---------------------------|----------------------------------|----------------------------------------------------------------------------|
+| 1 | Bexultan Kalabay          | Team Lead, Full-stack Developer  | Backend, web app, mobile app, CI, code review and merging                  |
+| 2 | Azizbek Manarbekuly       | Open Source Compliance           | LICENSE, Code of Conduct, first versions of CONTRIBUTING.md and PRIVACY.md |
+| 3 | Zhiger Dinmukhamed        | Technical Writer                 | README: project overview, setup guide and user guide                       |
+| 4 | Ashirali-Dulat Kopbergen  | Documentation and Privacy        | PRIVACY.md, OWNERSHIP.md, CONTRIBUTING.md                                  |
+| 5 | Yerassyl Maitan           | Repository Workflow              | Pull request template, Dependabot configuration, contribution process      |
 
 ## Project Repository
 
@@ -29,3 +29,4 @@ https://github.com/kbexultan/OpenSourceProject
 All contributors are listed in the commit history of the GitHub repository.
 
 Any change to project ownership or licensing must be agreed upon by the contributors concerned.
+
