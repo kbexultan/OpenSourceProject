@@ -1,10 +1,10 @@
 # SAVEAT
 Save food. Save money.
 
-SAVEAT is [one sentence: what the app does, e.g. "a platform that helps people buy surplus food at a discount"] for [who uses it: customers, shops, cafes].
+SAVEAT is a web and mobile platform where cafes, bakeries and shops sell their surplus food at a discount before it goes to waste, and customers reserve it and pick it up nearby.
 
 ## Sustainable Development Goal
-SAVEAT supports SDG 12 (Responsible Consumption and Production), target 12.3: reducing food waste. [One or two sentences in your own words: how exactly the app reduces food waste.]
+SAVEAT supports SDG 12 (Responsible Consumption and Production), target 12.3: reducing food waste. Businesses publish food that is still good but would otherwise be thrown away at the end of the day, with a pickup time window and a reduced price. Every reservation means a portion of food is eaten instead of wasted, while customers save money and businesses recover part of the cost.
 
 ## Platform independence
 SAVEAT is built with open technologies: Next.js (web), React Native with Expo (mobile), FastAPI (backend) and PostgreSQL (database). The project can run locally with Docker (see `docker-compose.test.yml`), so it does not depend on one proprietary platform or cloud provider.
@@ -19,10 +19,35 @@ SAVEAT is built with open technologies: Next.js (web), React Native with Expo (m
 - Ownership: [OWNERSHIP.md](OWNERSHIP.md)
 
 ## How to use SAVEAT
-1. [Step 1, e.g. open the website and create an account]
-2. [Step 2, e.g. browse available food offers]
-3. [Step 3, e.g. add items to the cart and place an order]
-4. [Step 4, e.g. pick up the order]
+**For customers**
+1. Open the website or the mobile app and create an account.
+2. Browse discounted food offers on the home page or on the map, and filter them by category.
+3. Add offers to the cart and reserve them. You pay on pickup.
+4. Come to the store within the pickup window and show your pickup code.
+
+**For businesses**
+1. Register a business account (new businesses are approved before they can sell).
+2. Add branches and products, then publish offers with a discounted price, quantity and pickup window.
+3. Follow incoming orders in the business dashboard.
+4. Confirm pickup by entering the customer's pickup code.
+
+## Team and roles
+| Member | Role | Responsibilities |
+| --- | --- | --- |
+| Bexultan Kalabay | Team Lead, Full-stack Developer | Backend (FastAPI, PostgreSQL), web app, mobile app, CI, code review and merging |
+| Azizbek Manarbekuly | Open Source Compliance | LICENSE, Code of Conduct, first versions of CONTRIBUTING.md and PRIVACY.md |
+| Zhiger Dinmukhamed | Technical Writer | README: project overview, setup guide and user guide |
+| Ashirali-Dulat Kopbergen | Documentation and Privacy | PRIVACY.md, OWNERSHIP.md, CONTRIBUTING.md |
+| Yerassyl Maitan | Repository Workflow | Pull request template, Dependabot configuration, contribution process |
+
+See [OWNERSHIP.md](OWNERSHIP.md) for project ownership.
+
+## AI usage
+We used AI tools (Claude) as an assistant during the project:
+- **Code:** help with finding bugs, and writing automated tests.
+- **Documentation** Сhecking documentation against the assignment criteria.
+
+The team defined the idea, the requirements and the features, and made all design decisions. Every AI suggestion was reviewed, tested and accepted or rejected by a team member before it was committed. AI was not used to generate fake data, commits or contributions.
 
 ---
 
